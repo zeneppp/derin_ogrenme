@@ -1,0 +1,268 @@
+{
+  "not": "Yalnızca açıklama amaçlı ek analiz; Model A'nın seçimini ve sonuçlarını etkilemez.",
+  "kume": "dogrulama",
+  "farkin_kaynagi": {
+    "Lojistik regresyon (Defter 1)": {
+      "macro_f1": 0.6862830731156968,
+      "churn_recall": 0.7310885608856088,
+      "churn_precision": 0.502058916693063,
+      "accuracy": 0.7126666666666667
+    },
+    "Dilimlenmiş lojistik regresyon": {
+      "macro_f1": 0.7847632186690905,
+      "churn_recall": 0.8154981549815498,
+      "churn_precision": 0.631879914224446,
+      "accuracy": 0.8093333333333333
+    },
+    "Ağaç tabanlı, derinlik 1": {
+      "macro_f1": 0.7902653914080797,
+      "churn_recall": 0.8261070110701108,
+      "churn_precision": 0.6375934496262015,
+      "accuracy": 0.814
+    },
+    "Ağaç tabanlı, serbest derinlik": {
+      "macro_f1": 0.8946087629300583,
+      "churn_recall": 0.8413284132841329,
+      "churn_precision": 0.8579492003762935,
+      "accuracy": 0.9138666666666667
+    },
+    "Model A (3 tohum ort.)": {
+      "macro_f1": 0.8833262644193441,
+      "churn_recall": 0.8165744157441575,
+      "churn_precision": 0.8499979867209385,
+      "accuracy": 0.9051999999999999
+    }
+  },
+  "sizinti_kontrolleri": {
+    "degerler": {
+      "ortak_satir": 0,
+      "ayni_ozellikli_satir": 0,
+      "hedef_girdilerde": false,
+      "egitim_ortalama_sapmasi": 2.338290214538574e-08,
+      "egitim_std_sapmasi": 6.448200640107871e-09,
+      "dogrulama_ortalama_sapmasi": 0.02237827228728032,
+      "karisik_etiket_macro_f1": 0.5108393608709254
+    },
+    "gecti": {
+      "Eğitim ve doğrulamada ortak satır yok": true,
+      "Birebir aynı özellikli satır yok": true,
+      "Hedef sütun girdilerde yok": true,
+      "Ölçekleme istatistikleri eğitim kümesinden": true,
+      "Karışık etiketle sonuç şans düzeyinde (< 0,55)": true
+    }
+  },
+  "lifetime_value_olmadan": {
+    "tohumlar": {
+      "42": {
+        "macro_f1": 0.861673626309533,
+        "churn_recall": 0.7984317343173432,
+        "churn_precision": 0.8073694029850746,
+        "accuracy": 0.8866666666666667
+      },
+      "43": {
+        "macro_f1": 0.8575053909385808,
+        "churn_recall": 0.8067343173431735,
+        "churn_precision": 0.7899728997289973,
+        "accuracy": 0.8821333333333333
+      },
+      "44": {
+        "macro_f1": 0.8592009371585623,
+        "churn_recall": 0.8118081180811808,
+        "churn_precision": 0.7903008531656938,
+        "accuracy": 0.8833333333333333
+      }
+    },
+    "ortalama": {
+      "macro_f1": 0.8594599848022254,
+      "churn_recall": 0.8056580565805658,
+      "churn_precision": 0.7958810519599219,
+      "accuracy": 0.8840444444444445
+    },
+    "standart_sapma": {
+      "macro_f1": 0.002096157386309501,
+      "churn_recall": 0.006752826339482713,
+      "churn_precision": 0.009950555025826762,
+      "accuracy": 0.0023488373798620454
+    }
+  },
+  "ozellik_etkisi": {
+    "Customer_Service_Calls": {
+      "macro_f1_dususu": 0.13491784449454378,
+      "ss": 0.0023427489546596074
+    },
+    "Lifetime_Value": {
+      "macro_f1_dususu": 0.13359942662121535,
+      "ss": 0.0035126004928561876
+    },
+    "Cart_Abandonment_Rate": {
+      "macro_f1_dususu": 0.08304495921191553,
+      "ss": 0.0026804452750231814
+    },
+    "Age": {
+      "macro_f1_dususu": 0.0514466861713549,
+      "ss": 0.003045889337172177
+    },
+    "Days_Since_Last_Purchase": {
+      "macro_f1_dususu": 0.04894650327371114,
+      "ss": 0.0012260161550741177
+    },
+    "Email_Open_Rate": {
+      "macro_f1_dususu": 0.040558127722798924,
+      "ss": 0.002531353207797366
+    },
+    "Discount_Usage_Rate": {
+      "macro_f1_dususu": 0.03842803993938738,
+      "ss": 0.0032483483676043604
+    },
+    "Returns_Rate": {
+      "macro_f1_dususu": 0.02006114721530652,
+      "ss": 0.0010796657475771394
+    },
+    "Total_Purchases": {
+      "macro_f1_dususu": 0.019603033099041937,
+      "ss": 0.004099156340065544
+    },
+    "Session_Duration_Avg": {
+      "macro_f1_dususu": 0.012495094239482871,
+      "ss": 0.0016071837495846939
+    },
+    "Pages_Per_Session": {
+      "macro_f1_dususu": 0.005997176939755093,
+      "ss": 0.0024589825107906855
+    },
+    "Login_Frequency": {
+      "macro_f1_dususu": 0.005337358010940596,
+      "ss": 0.0005860238274676421
+    },
+    "Product_Reviews_Written": {
+      "macro_f1_dususu": 0.005172800258699477,
+      "ss": 0.0024000566728069124
+    },
+    "Wishlist_Items": {
+      "macro_f1_dususu": 0.004375591058625527,
+      "ss": 0.0003045626427984326
+    },
+    "Average_Order_Value": {
+      "macro_f1_dususu": 0.0033846705371737653,
+      "ss": 0.0004260067891000312
+    },
+    "Email_Open_Rate_eksik": {
+      "macro_f1_dususu": 0.003350866894724421,
+      "ss": 0.0006615747750659173
+    },
+    "Country": {
+      "macro_f1_dususu": 0.003266781075216222,
+      "ss": 0.0012088013392366165
+    },
+    "City": {
+      "macro_f1_dususu": 0.0030059431911597587,
+      "ss": 0.000650471572880646
+    },
+    "Mobile_App_Usage": {
+      "macro_f1_dususu": 0.0027329893878774124,
+      "ss": 0.0007164824313962409
+    },
+    "Session_Duration_Avg_eksik": {
+      "macro_f1_dususu": 0.0013843939788122709,
+      "ss": 0.0008497334609295864
+    },
+    "Social_Media_Engagement_Score": {
+      "macro_f1_dususu": 0.0009746829642128733,
+      "ss": 0.0006657567298691227
+    },
+    "Signup_Quarter": {
+      "macro_f1_dususu": 0.0008545365815334716,
+      "ss": 0.0010705139971512916
+    },
+    "Payment_Method_Diversity": {
+      "macro_f1_dususu": 0.0005250049395386943,
+      "ss": 0.000865396193357085
+    },
+    "Credit_Balance": {
+      "macro_f1_dususu": 0.000264634537629845,
+      "ss": 0.0006425950235718134
+    },
+    "Membership_Years": {
+      "macro_f1_dususu": 9.094031557454288e-05,
+      "ss": 0.0005414886519197249
+    },
+    "Gender": {
+      "macro_f1_dususu": 3.5007635670917615e-05,
+      "ss": 0.00010951618364339328
+    }
+  },
+  "dilimlere_gore_churn_yuzdesi": {
+    "Customer_Service_Calls": [
+      12,
+      12,
+      16,
+      19,
+      40,
+      38,
+      42,
+      45,
+      55
+    ],
+    "Lifetime_Value": [
+      57,
+      35,
+      26,
+      20,
+      17,
+      14,
+      15,
+      29,
+      43,
+      34
+    ],
+    "Cart_Abandonment_Rate": [
+      17,
+      18,
+      20,
+      20,
+      21,
+      23,
+      26,
+      32,
+      44,
+      69
+    ],
+    "Age": [
+      47,
+      31,
+      28,
+      25,
+      25,
+      25,
+      26,
+      25,
+      29,
+      28
+    ],
+    "Days_Since_Last_Purchase": [
+      20,
+      24,
+      23,
+      27,
+      30,
+      29,
+      28,
+      28,
+      38,
+      43
+    ],
+    "Email_Open_Rate": [
+      56,
+      40,
+      33,
+      28,
+      31,
+      24,
+      18,
+      21,
+      18,
+      18
+    ]
+  },
+  "raporda_sinirlilik": "Lifetime_Value sütununun hangi tarihte hesaplandığı veri setinde belirtilmiyor. Müşteri ayrıldıktan sonraki dönemi de kapsıyorsa gelecek bilgisi taşır ve gerçek kullanımda aynı başarı elde edilemeyebilir. Sütun tutuldu; onsuz eğitilen Model A'nın doğrulama Macro-F1 değeri 0.859 ± 0.002 (sütunla 0.883 ± 0.004, lojistik regresyon 0.686)."
+}

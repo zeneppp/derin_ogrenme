@@ -1,0 +1,109 @@
+{
+  "katmanlar": [
+    128,
+    64,
+    32
+  ],
+  "dropout": 0.2,
+  "batch": 256,
+  "sayisal_adet": 22,
+  "sinif_sayilari": [
+    4,
+    9,
+    41,
+    5
+  ],
+  "optimizer": "AdamW",
+  "sinif_agirliklari": [
+    0.703234851360321,
+    1.730103850364685
+  ],
+  "en_fazla_epoch": 50,
+  "sabir": 7,
+  "karar_esigi": 0.5,
+  "tohumlar": [
+    42,
+    43,
+    44
+  ],
+  "autoencoder": {
+    "lr": 0.0003,
+    "gurultu": 0.0,
+    "weight_decay": 0.0001,
+    "toplam_parametre": 37199
+  },
+  "senaryolar": {
+    "B1": {
+      "lr": 0.003,
+      "weight_decay": 0.0001,
+      "donuk_parametreler": [
+        "encoder.embeddingler.0.weight",
+        "encoder.embeddingler.1.weight",
+        "encoder.embeddingler.2.weight",
+        "encoder.embeddingler.3.weight",
+        "encoder.katmanlar.0.weight",
+        "encoder.katmanlar.0.bias",
+        "encoder.katmanlar.3.weight",
+        "encoder.katmanlar.3.bias",
+        "encoder.katmanlar.6.weight",
+        "encoder.katmanlar.6.bias"
+      ],
+      "dosya_oneki": "model_b1",
+      "egitilebilir_parametre": 66,
+      "toplam_parametre": 16384
+    },
+    "B2": {
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "donuk_parametreler": [
+        "encoder.embeddingler.0.weight",
+        "encoder.embeddingler.1.weight",
+        "encoder.embeddingler.2.weight",
+        "encoder.embeddingler.3.weight",
+        "encoder.katmanlar.0.weight",
+        "encoder.katmanlar.0.bias",
+        "encoder.katmanlar.3.weight",
+        "encoder.katmanlar.3.bias"
+      ],
+      "dosya_oneki": "model_b2",
+      "egitilebilir_parametre": 2146,
+      "toplam_parametre": 16384
+    },
+    "B3": {
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "donuk_parametreler": [],
+      "dosya_oneki": "model_b3",
+      "egitilebilir_parametre": 16384,
+      "toplam_parametre": 16384
+    }
+  },
+  "onceki_secimler": {
+    "B2 (3e-4)": {
+      "lr": 0.0003,
+      "weight_decay": 0.0,
+      "donuk_parametreler": [
+        "encoder.embeddingler.0.weight",
+        "encoder.embeddingler.1.weight",
+        "encoder.embeddingler.2.weight",
+        "encoder.embeddingler.3.weight",
+        "encoder.katmanlar.0.weight",
+        "encoder.katmanlar.0.bias",
+        "encoder.katmanlar.3.weight",
+        "encoder.katmanlar.3.bias"
+      ],
+      "dosya_oneki": "model_b2_lr3e-4",
+      "egitilebilir_parametre": 2146,
+      "toplam_parametre": 16384
+    },
+    "B3 (1e-4)": {
+      "lr": 0.0001,
+      "weight_decay": 0.0,
+      "donuk_parametreler": [],
+      "dosya_oneki": "model_b3_lr1e-4",
+      "egitilebilir_parametre": 16384,
+      "toplam_parametre": 16384
+    }
+  },
+  "en_iyi_senaryo": "B3"
+}

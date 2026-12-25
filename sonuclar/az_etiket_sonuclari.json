@@ -1,0 +1,785 @@
+{
+  "kume": "dogrulama",
+  "olcut": "macro_f1",
+  "tohumlar": [
+    42,
+    43,
+    44
+  ],
+  "ayar": {
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "b1": {
+      "lr": 0.003,
+      "weight_decay": 0.0001
+    },
+    "en_fazla_epoch": 300,
+    "sabir": 30,
+    "yuzde_100": "kayıtlı Model A ve seçilen B3 sonuçları (50 epoch, sabır 7)"
+  },
+  "sonuclar": {
+    "0.01": {
+      "satir": 350,
+      "churn_satiri": 101,
+      "A": {
+        "ortalama": 0.7006879729578893,
+        "standart_sapma": 0.011170341255741045,
+        "tohumlar": {
+          "42": {
+            "macro_f1": 0.7061309938184265,
+            "churn_recall": 0.5719557195571956,
+            "churn_precision": 0.5879563774300617,
+            "accuracy": 0.7604,
+            "karisiklik_matrisi": [
+              [
+                4463,
+                869
+              ],
+              [
+                928,
+                1240
+              ]
+            ],
+            "egitim_macro_f1": 0.993041472821981,
+            "en_iyi_epoch": 54,
+            "epoch_sayisi": 84,
+            "sure_sn": 1.6,
+            "egitilebilir_parametre": 16384,
+            "toplam_parametre": 16384
+          },
+          "43": {
+            "macro_f1": 0.7080934890756025,
+            "churn_recall": 0.6047047970479705,
+            "churn_precision": 0.5747479175800088,
+            "accuracy": 0.7564,
+            "karisiklik_matrisi": [
+              [
+                4362,
+                970
+              ],
+              [
+                857,
+                1311
+              ]
+            ],
+            "egitim_macro_f1": 0.8930771125893078,
+            "en_iyi_epoch": 37,
+            "epoch_sayisi": 67,
+            "sure_sn": 1.2,
+            "egitilebilir_parametre": 16384,
+            "toplam_parametre": 16384
+          },
+          "44": {
+            "macro_f1": 0.6878394359796389,
+            "churn_recall": 0.6231549815498155,
+            "churn_precision": 0.528974158183242,
+            "accuracy": 0.7306666666666667,
+            "karisiklik_matrisi": [
+              [
+                4129,
+                1203
+              ],
+              [
+                817,
+                1351
+              ]
+            ],
+            "egitim_macro_f1": 0.8690961400143851,
+            "en_iyi_epoch": 33,
+            "epoch_sayisi": 63,
+            "sure_sn": 1.1,
+            "egitilebilir_parametre": 16384,
+            "toplam_parametre": 16384
+          }
+        }
+      },
+      "B3": {
+        "ortalama": 0.6712629911721103,
+        "standart_sapma": 0.0296219576785803,
+        "tohumlar": {
+          "42": {
+            "macro_f1": 0.6929033516012897,
+            "churn_recall": 0.5751845018450185,
+            "churn_precision": 0.5574430040232454,
+            "accuracy": 0.7452,
+            "karisiklik_matrisi": [
+              [
+                4342,
+                990
+              ],
+              [
+                921,
+                1247
+              ]
+            ],
+            "egitim_macro_f1": 1.0,
+            "en_iyi_epoch": 169,
+            "epoch_sayisi": 199,
+            "sure_sn": 3.7,
+            "egitilebilir_parametre": 16384,
+            "toplam_parametre": 16384,
+            "b1_macro_f1": 0.6405392674822726,
+            "b1_sure_sn": 2.1
+          },
+          "43": {
+            "macro_f1": 0.6833825467250271,
+            "churn_recall": 0.5862546125461254,
+            "churn_precision": 0.5338093238135238,
+            "accuracy": 0.7324,
+            "karisiklik_matrisi": [
+              [
+                4222,
+                1110
+              ],
+              [
+                897,
+                1271
+              ]
+            ],
+            "egitim_macro_f1": 0.9561365454878483,
+            "en_iyi_epoch": 119,
+            "epoch_sayisi": 149,
+            "sure_sn": 2.5,
+            "egitilebilir_parametre": 16384,
+            "toplam_parametre": 16384,
+            "b1_macro_f1": 0.5883188663338971,
+            "b1_sure_sn": 1.0
+          },
+          "44": {
+            "macro_f1": 0.6375030751900144,
+            "churn_recall": 0.540129151291513,
+            "churn_precision": 0.4670921420023933,
+            "accuracy": 0.6889333333333333,
+            "karisiklik_matrisi": [
+              [
+                3996,
+                1336
+              ],
+              [
+                997,
+                1171
+              ]
+            ],
+            "egitim_macro_f1": 0.9243347352698401,
+            "en_iyi_epoch": 95,
+            "epoch_sayisi": 125,
+            "sure_sn": 2.4,
+            "egitilebilir_parametre": 16384,
+            "toplam_parametre": 16384,
+            "b1_macro_f1": 0.5738444521699113,
+            "b1_sure_sn": 1.2
+          }
+        }
+      },
+      "karar": "belirgin fark yok"
+    },
+    "0.05": {
+      "satir": 1750,
+      "churn_satiri": 506,
+      "A": {
+        "ortalama": 0.7618290797113351,
+        "standart_sapma": 0.010647479992341393,
+        "tohumlar": {
+          "42": {
+            "macro_f1": 0.7740857902264983,
+            "churn_recall": 0.6789667896678967,
+            "churn_precision": 0.6786537574919318,
+            "accuracy": 0.8142666666666667,
+            "karisiklik_matrisi": [
+              [
+                4635,
+                697
+              ],
+              [
+                696,
+                1472
+              ]
+            ],
+            "egitim_macro_f1": 0.9523475209463723,
+            "en_iyi_epoch": 45,
+            "epoch_sayisi": 75,
+            "sure_sn": 2.3,
+            "egitilebilir_parametre": 16384,
+            "toplam_parametre": 16384
+          },
+          "43": {
+            "macro_f1": 0.7548648921153458,
+            "churn_recall": 0.6928044280442804,
+            "churn_precision": 0.6279264214046822,
+            "accuracy": 0.7925333333333333,
+            "karisiklik_matrisi": [
+              [
+                4442,
+                890
+              ],
+              [
+                666,
+                1502
+              ]
+            ],
+            "egitim_macro_f1": 0.8969692608607482,
+            "en_iyi_epoch": 31,
+            "epoch_sayisi": 61,
+            "sure_sn": 1.8,
+            "egitilebilir_parametre": 16384,
+            "toplam_parametre": 16384
+          },
+          "44": {
+            "macro_f1": 0.7565365567921615,
+            "churn_recall": 0.6748154981549815,
+            "churn_precision": 0.6411042944785276,
+            "accuracy": 0.7968,
+            "karisiklik_matrisi": [
+              [
+                4513,
+                819
+              ],
+              [
+                705,
+                1463
+              ]
+            ],
+            "egitim_macro_f1": 0.92580993575121,
+            "en_iyi_epoch": 40,
+            "epoch_sayisi": 70,
+            "sure_sn": 2.2,
+            "egitilebilir_parametre": 16384,
+            "toplam_parametre": 16384
+          }
+        }
+      },
+      "B3": {
+        "ortalama": 0.7475208865038908,
+        "standart_sapma": 0.002178646339398078,
+        "tohumlar": {
+          "42": {
+            "macro_f1": 0.748664645276393,
+            "churn_recall": 0.6379151291512916,
+            "churn_precision": 0.6456582633053222,
+            "accuracy": 0.7941333333333334,
+            "karisiklik_matrisi": [
+              [
+                4573,
+                759
+              ],
+              [
+                785,
+                1383
+              ]
+            ],
+            "egitim_macro_f1": 0.9751235530200006,
+            "en_iyi_epoch": 110,
+            "epoch_sayisi": 140,
+            "sure_sn": 4.3,
+            "egitilebilir_parametre": 16384,
+            "toplam_parametre": 16384,
+            "b1_macro_f1": 0.6769489459293739,
+            "b1_sure_sn": 4.3
+          },
+          "43": {
+            "macro_f1": 0.7450085531050654,
+            "churn_recall": 0.6545202952029521,
+            "churn_precision": 0.6273209549071618,
+            "accuracy": 0.7877333333333333,
+            "karisiklik_matrisi": [
+              [
+                4489,
+                843
+              ],
+              [
+                749,
+                1419
+              ]
+            ],
+            "egitim_macro_f1": 0.8939927682099456,
+            "en_iyi_epoch": 59,
+            "epoch_sayisi": 89,
+            "sure_sn": 2.6,
+            "egitilebilir_parametre": 16384,
+            "toplam_parametre": 16384,
+            "b1_macro_f1": 0.6636328844451886,
+            "b1_sure_sn": 2.7
+          },
+          "44": {
+            "macro_f1": 0.7488894611302142,
+            "churn_recall": 0.6738929889298892,
+            "churn_precision": 0.6251604621309371,
+            "accuracy": 0.7889333333333334,
+            "karisiklik_matrisi": [
+              [
+                4456,
+                876
+              ],
+              [
+                707,
+                1461
+              ]
+            ],
+            "egitim_macro_f1": 0.8598337793524555,
+            "en_iyi_epoch": 54,
+            "epoch_sayisi": 84,
+            "sure_sn": 2.7,
+            "egitilebilir_parametre": 16384,
+            "toplam_parametre": 16384,
+            "b1_macro_f1": 0.6384207071453927,
+            "b1_sure_sn": 2.3
+          }
+        }
+      },
+      "karar": "daha düşük"
+    },
+    "0.1": {
+      "satir": 3500,
+      "churn_satiri": 1012,
+      "A": {
+        "ortalama": 0.7998669863593438,
+        "standart_sapma": 0.014402693893858447,
+        "tohumlar": {
+          "42": {
+            "macro_f1": 0.8162446021648437,
+            "churn_recall": 0.7338560885608856,
+            "churn_precision": 0.7424171721885208,
+            "accuracy": 0.8494666666666667,
+            "karisiklik_matrisi": [
+              [
+                4780,
+                552
+              ],
+              [
+                577,
+                1591
+              ]
+            ],
+            "egitim_macro_f1": 0.9579206701157921,
+            "en_iyi_epoch": 52,
+            "epoch_sayisi": 82,
+            "sure_sn": 3.4,
+            "egitilebilir_parametre": 16384,
+            "toplam_parametre": 16384
+          },
+          "43": {
+            "macro_f1": 0.789174607647576,
+            "churn_recall": 0.690959409594096,
+            "churn_precision": 0.7069372345445966,
+            "accuracy": 0.8278666666666666,
+            "karisiklik_matrisi": [
+              [
+                4711,
+                621
+              ],
+              [
+                670,
+                1498
+              ]
+            ],
+            "egitim_macro_f1": 0.9598518910550409,
+            "en_iyi_epoch": 54,
+            "epoch_sayisi": 84,
+            "sure_sn": 3.4,
+            "egitilebilir_parametre": 16384,
+            "toplam_parametre": 16384
+          },
+          "44": {
+            "macro_f1": 0.7941817492656117,
+            "churn_recall": 0.7052583025830258,
+            "churn_precision": 0.7088548910523875,
+            "accuracy": 0.8310666666666666,
+            "karisiklik_matrisi": [
+              [
+                4704,
+                628
+              ],
+              [
+                639,
+                1529
+              ]
+            ],
+            "egitim_macro_f1": 0.9442610714476127,
+            "en_iyi_epoch": 47,
+            "epoch_sayisi": 77,
+            "sure_sn": 3.2,
+            "egitilebilir_parametre": 16384,
+            "toplam_parametre": 16384
+          }
+        }
+      },
+      "B3": {
+        "ortalama": 0.7812329653084001,
+        "standart_sapma": 0.007894102972750644,
+        "tohumlar": {
+          "42": {
+            "macro_f1": 0.7894540748346495,
+            "churn_recall": 0.6595940959409594,
+            "churn_precision": 0.7333333333333333,
+            "accuracy": 0.8322666666666667,
+            "karisiklik_matrisi": [
+              [
+                4812,
+                520
+              ],
+              [
+                738,
+                1430
+              ]
+            ],
+            "egitim_macro_f1": 0.9623573612868763,
+            "en_iyi_epoch": 84,
+            "epoch_sayisi": 114,
+            "sure_sn": 4.7,
+            "egitilebilir_parametre": 16384,
+            "toplam_parametre": 16384,
+            "b1_macro_f1": 0.6821590487460287,
+            "b1_sure_sn": 2.5
+          },
+          "43": {
+            "macro_f1": 0.7805322317081007,
+            "churn_recall": 0.6660516605166051,
+            "churn_precision": 0.7040468064358849,
+            "accuracy": 0.8225333333333333,
+            "karisiklik_matrisi": [
+              [
+                4725,
+                607
+              ],
+              [
+                724,
+                1444
+              ]
+            ],
+            "egitim_macro_f1": 0.9635017251583493,
+            "en_iyi_epoch": 83,
+            "epoch_sayisi": 113,
+            "sure_sn": 4.6,
+            "egitilebilir_parametre": 16384,
+            "toplam_parametre": 16384,
+            "b1_macro_f1": 0.6652045971906058,
+            "b1_sure_sn": 1.8
+          },
+          "44": {
+            "macro_f1": 0.7737125893824504,
+            "churn_recall": 0.684040590405904,
+            "churn_precision": 0.6743974533879036,
+            "accuracy": 0.8132,
+            "karisiklik_matrisi": [
+              [
+                4616,
+                716
+              ],
+              [
+                685,
+                1483
+              ]
+            ],
+            "egitim_macro_f1": 0.9704717959544202,
+            "en_iyi_epoch": 103,
+            "epoch_sayisi": 133,
+            "sure_sn": 5.5,
+            "egitilebilir_parametre": 16384,
+            "toplam_parametre": 16384,
+            "b1_macro_f1": 0.6476171230660356,
+            "b1_sure_sn": 1.3
+          }
+        }
+      },
+      "karar": "belirgin fark yok"
+    },
+    "0.25": {
+      "satir": 8750,
+      "churn_satiri": 2529,
+      "A": {
+        "ortalama": 0.8495840195898204,
+        "standart_sapma": 0.0021518361256840516,
+        "tohumlar": {
+          "42": {
+            "macro_f1": 0.8520321225362211,
+            "churn_recall": 0.7859778597785978,
+            "churn_precision": 0.7925581395348837,
+            "accuracy": 0.8786666666666667,
+            "karisiklik_matrisi": [
+              [
+                4886,
+                446
+              ],
+              [
+                464,
+                1704
+              ]
+            ],
+            "egitim_macro_f1": 0.9144317368782576,
+            "en_iyi_epoch": 26,
+            "epoch_sayisi": 56,
+            "sure_sn": 4.6,
+            "egitilebilir_parametre": 16384,
+            "toplam_parametre": 16384
+          },
+          "43": {
+            "macro_f1": 0.847991874806891,
+            "churn_recall": 0.775830258302583,
+            "churn_precision": 0.7904135338345865,
+            "accuracy": 0.8757333333333334,
+            "karisiklik_matrisi": [
+              [
+                4886,
+                446
+              ],
+              [
+                486,
+                1682
+              ]
+            ],
+            "egitim_macro_f1": 0.9302486235395564,
+            "en_iyi_epoch": 42,
+            "epoch_sayisi": 72,
+            "sure_sn": 6.0,
+            "egitilebilir_parametre": 16384,
+            "toplam_parametre": 16384
+          },
+          "44": {
+            "macro_f1": 0.8487280614263493,
+            "churn_recall": 0.7638376383763837,
+            "churn_precision": 0.8027144934561319,
+            "accuracy": 0.8774666666666666,
+            "karisiklik_matrisi": [
+              [
+                4925,
+                407
+              ],
+              [
+                512,
+                1656
+              ]
+            ],
+            "egitim_macro_f1": 0.9479449730868315,
+            "en_iyi_epoch": 58,
+            "epoch_sayisi": 88,
+            "sure_sn": 7.2,
+            "egitilebilir_parametre": 16384,
+            "toplam_parametre": 16384
+          }
+        }
+      },
+      "B3": {
+        "ortalama": 0.8402660466286566,
+        "standart_sapma": 0.007876773551508707,
+        "tohumlar": {
+          "42": {
+            "macro_f1": 0.8485217771132868,
+            "churn_recall": 0.783210332103321,
+            "churn_precision": 0.7857473391948172,
+            "accuracy": 0.8756,
+            "karisiklik_matrisi": [
+              [
+                4869,
+                463
+              ],
+              [
+                470,
+                1698
+              ]
+            ],
+            "egitim_macro_f1": 0.9257522531579039,
+            "en_iyi_epoch": 50,
+            "epoch_sayisi": 80,
+            "sure_sn": 6.7,
+            "egitilebilir_parametre": 16384,
+            "toplam_parametre": 16384,
+            "b1_macro_f1": 0.6822217144223932,
+            "b1_sure_sn": 2.0
+          },
+          "43": {
+            "macro_f1": 0.8394435931920938,
+            "churn_recall": 0.757380073800738,
+            "churn_precision": 0.7833969465648855,
+            "accuracy": 0.8693333333333333,
+            "karisiklik_matrisi": [
+              [
+                4878,
+                454
+              ],
+              [
+                526,
+                1642
+              ]
+            ],
+            "egitim_macro_f1": 0.9311855912550817,
+            "en_iyi_epoch": 57,
+            "epoch_sayisi": 87,
+            "sure_sn": 7.2,
+            "egitilebilir_parametre": 16384,
+            "toplam_parametre": 16384,
+            "b1_macro_f1": 0.6756204536001182,
+            "b1_sure_sn": 3.1
+          },
+          "44": {
+            "macro_f1": 0.832832769580589,
+            "churn_recall": 0.7287822878228782,
+            "churn_precision": 0.7907907907907908,
+            "accuracy": 0.8658666666666667,
+            "karisiklik_matrisi": [
+              [
+                4914,
+                418
+              ],
+              [
+                588,
+                1580
+              ]
+            ],
+            "egitim_macro_f1": 0.9445733069953707,
+            "en_iyi_epoch": 69,
+            "epoch_sayisi": 99,
+            "sure_sn": 8.1,
+            "egitilebilir_parametre": 16384,
+            "toplam_parametre": 16384,
+            "b1_macro_f1": 0.6648445678327367,
+            "b1_sure_sn": 3.5
+          }
+        }
+      },
+      "karar": "belirgin fark yok"
+    },
+    "1": {
+      "satir": 35000,
+      "churn_satiri": 10115,
+      "A": {
+        "ortalama": 0.8833262644193441,
+        "standart_sapma": 0.0036746391585274095,
+        "tohumlar": {
+          "42": {
+            "macro_f1": 0.8847268980407876,
+            "churn_recall": 0.8136531365313653,
+            "churn_precision": 0.8563106796116505,
+            "accuracy": 0.9066666666666666,
+            "karisiklik_matrisi": [
+              [
+                5036,
+                296
+              ],
+              [
+                404,
+                1764
+              ]
+            ],
+            "en_iyi_epoch": 26,
+            "epoch_sayisi": 33,
+            "sure_sn": 25.3,
+            "parametre": 16384
+          },
+          "43": {
+            "macro_f1": 0.8791572818652502,
+            "churn_recall": 0.8261070110701108,
+            "churn_precision": 0.829935125115848,
+            "accuracy": 0.9008,
+            "karisiklik_matrisi": [
+              [
+                4965,
+                367
+              ],
+              [
+                377,
+                1791
+              ]
+            ],
+            "en_iyi_epoch": 21,
+            "epoch_sayisi": 28,
+            "sure_sn": 22.9,
+            "parametre": 16384
+          },
+          "44": {
+            "macro_f1": 0.8860946133519949,
+            "churn_recall": 0.8099630996309963,
+            "churn_precision": 0.8637481554353172,
+            "accuracy": 0.9081333333333333,
+            "karisiklik_matrisi": [
+              [
+                5055,
+                277
+              ],
+              [
+                412,
+                1756
+              ]
+            ],
+            "en_iyi_epoch": 25,
+            "epoch_sayisi": 32,
+            "sure_sn": 28.7,
+            "parametre": 16384
+          }
+        }
+      },
+      "B3": {
+        "ortalama": 0.8793638508567551,
+        "standart_sapma": 0.0029085483522700486,
+        "tohumlar": {
+          "42": {
+            "macro_f1": 0.8800386983734161,
+            "churn_recall": 0.8201107011070111,
+            "churn_precision": 0.8374941121055111,
+            "accuracy": 0.902,
+            "karisiklik_matrisi": [
+              [
+                4987,
+                345
+              ],
+              [
+                390,
+                1778
+              ]
+            ],
+            "egitim_macro_f1": 0.9034494801642123,
+            "en_iyi_epoch": 30,
+            "epoch_sayisi": 37,
+            "sure_sn": 11.6,
+            "egitilebilir_parametre": 16384,
+            "toplam_parametre": 16384
+          },
+          "43": {
+            "macro_f1": 0.8818756531581531,
+            "churn_recall": 0.8030442804428044,
+            "churn_precision": 0.8584812623274162,
+            "accuracy": 0.9048,
+            "karisiklik_matrisi": [
+              [
+                5045,
+                287
+              ],
+              [
+                427,
+                1741
+              ]
+            ],
+            "egitim_macro_f1": 0.897544971485122,
+            "en_iyi_epoch": 22,
+            "epoch_sayisi": 29,
+            "sure_sn": 9.0,
+            "egitilebilir_parametre": 16384,
+            "toplam_parametre": 16384
+          },
+          "44": {
+            "macro_f1": 0.8761772010386963,
+            "churn_recall": 0.8095018450184502,
+            "churn_precision": 0.836510962821735,
+            "accuracy": 0.8992,
+            "karisiklik_matrisi": [
+              [
+                4989,
+                343
+              ],
+              [
+                413,
+                1755
+              ]
+            ],
+            "egitim_macro_f1": 0.8981726766515683,
+            "en_iyi_epoch": 25,
+            "epoch_sayisi": 32,
+            "sure_sn": 9.6,
+            "egitilebilir_parametre": 16384,
+            "toplam_parametre": 16384
+          }
+        }
+      },
+      "karar": "belirgin fark yok"
+    }
+  }
+}

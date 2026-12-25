@@ -1,0 +1,132 @@
+{
+  "kume": "dogrulama",
+  "karar_esigi": 0.5,
+  "cogunluk_sinifi": {
+    "tahmin_edilen_sinif": 0,
+    "parametre_sayisi": 0,
+    "macro_f1": 0.41552369077306733,
+    "churn_recall": 0.0,
+    "churn_precision": 0.0,
+    "accuracy": 0.7109333333333333,
+    "karisiklik_matrisi": [
+      [
+        5332,
+        0
+      ],
+      [
+        2168,
+        0
+      ]
+    ]
+  },
+  "lojistik_regresyon": {
+    "secilen_C": 0.01,
+    "parametre_sayisi": 78,
+    "macro_f1": 0.6862830731156968,
+    "churn_recall": 0.7310885608856088,
+    "churn_precision": 0.502058916693063,
+    "accuracy": 0.7126666666666667,
+    "karisiklik_matrisi": [
+      [
+        3760,
+        1572
+      ],
+      [
+        583,
+        1585
+      ]
+    ]
+  },
+  "C_denemeleri": [
+    {
+      "C": 0.001,
+      "macro_f1": 0.6828185744933082,
+      "churn_recall": 0.727859778597786,
+      "churn_precision": 0.497948879772799,
+      "accuracy": 0.7092,
+      "karisiklik_matrisi": [
+        [
+          3741,
+          1591
+        ],
+        [
+          590,
+          1578
+        ]
+      ],
+      "iterasyon": 16
+    },
+    {
+      "C": 0.01,
+      "macro_f1": 0.6862830731156968,
+      "churn_recall": 0.7310885608856088,
+      "churn_precision": 0.502058916693063,
+      "accuracy": 0.7126666666666667,
+      "karisiklik_matrisi": [
+        [
+          3760,
+          1572
+        ],
+        [
+          583,
+          1585
+        ]
+      ],
+      "iterasyon": 25
+    },
+    {
+      "C": 0.1,
+      "macro_f1": 0.6851842403172458,
+      "churn_recall": 0.7287822878228782,
+      "churn_precision": 0.5009511731135067,
+      "accuracy": 0.7117333333333333,
+      "karisiklik_matrisi": [
+        [
+          3758,
+          1574
+        ],
+        [
+          588,
+          1580
+        ]
+      ],
+      "iterasyon": 27
+    },
+    {
+      "C": 1,
+      "macro_f1": 0.6841382286060225,
+      "churn_recall": 0.7269372693726938,
+      "churn_precision": 0.4998414208690136,
+      "accuracy": 0.7108,
+      "karisiklik_matrisi": [
+        [
+          3755,
+          1577
+        ],
+        [
+          592,
+          1576
+        ]
+      ],
+      "iterasyon": 25
+    },
+    {
+      "C": 10,
+      "macro_f1": 0.6843760401244132,
+      "churn_recall": 0.7269372693726938,
+      "churn_precision": 0.5001586797841955,
+      "accuracy": 0.7110666666666666,
+      "karisiklik_matrisi": [
+        [
+          3757,
+          1575
+        ],
+        [
+          592,
+          1576
+        ]
+      ],
+      "iterasyon": 25
+    }
+  ]
+}

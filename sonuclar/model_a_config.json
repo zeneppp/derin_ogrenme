@@ -1,0 +1,39 @@
+{
+  "secilen_deneme": "A2",
+  "katmanlar": [
+    128,
+    64,
+    32
+  ],
+  "dropout": 0.2,
+  "weight_decay": 0.0001,
+  "lr": 0.001,
+  "batch": 256,
+  "sayisal_adet": 22,
+  "sinif_sayilari": [
+    4,
+    9,
+    41,
+    5
+  ],
+  "embedding_boyutlari": [
+    2,
+    5,
+    10,
+    3
+  ],
+  "parametre_sayisi": 16384,
+  "optimizer": "AdamW",
+  "sinif_agirliklari": [
+    0.703234851360321,
+    1.730103850364685
+  ],
+  "en_fazla_epoch": 50,
+  "sabir": 7,
+  "karar_esigi": 0.5,
+  "tohumlar": [
+    42,
+    43,
+    44
+  ]
+}
